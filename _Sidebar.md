@@ -2,10 +2,10 @@ vue-virtual-keyboard-component
 =====================
 
 * [[Home]]
-* [Introduction](./Introduction.md)
-* [Features](./Features.md)
-* [Installation and usage](./Installation.md)
-* [Select options for keyboard layouts](./SelectOptions.md)
+* [Introduction](./Introduction)
+* [Features](./Features)
+* [Installation and usage](./Installation)
+* [Select options for keyboard layouts](./SelectOptions)
 
 ### Keyboard props and events.
 #### Props
