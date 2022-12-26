@@ -11,4 +11,4 @@ vue-virtual-keyboard-component
 * TBD
 
 #### Events
-* TBD
+* To be done
